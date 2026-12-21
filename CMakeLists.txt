@@ -31,12 +31,14 @@ target_include_directories(socketcan_bridge_component PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
   $<INSTALL_INTERFACE:include>)
 target_link_libraries(socketcan_bridge_component
-  ${can_msgs_TARGETS}
-  ${diagnostic_msgs_TARGETS}
-  diagnostic_updater::diagnostic_updater
-  fmt::fmt
-  rclcpp::rclcpp
-  rclcpp_components::component
+  PUBLIC
+    ${can_msgs_TARGETS}
+    ${diagnostic_msgs_TARGETS}
+    diagnostic_updater::diagnostic_updater
+    rclcpp::rclcpp
+    rclcpp_components::component
+  PRIVATE
+    fmt::fmt
 )
 
 rclcpp_components_register_node(
@@ -51,6 +53,11 @@ install(
   ARCHIVE DESTINATION lib
   LIBRARY DESTINATION lib
   RUNTIME DESTINATION bin
+)
+
+install(
+  DIRECTORY include/
+  DESTINATION include/${PROJECT_NAME}
 )
 
 # EventsExecutor is supported from rclcpp version 21 or greater (iron)
