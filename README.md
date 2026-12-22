@@ -1,3 +1,26 @@
+## nobleo_socketcan_bridge (lyrical) - 1.1.0-1
+
+The packages in the `nobleo_socketcan_bridge` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release -r lyrical nobleo_socketcan_bridge` on `Tue, 22 Dec 2026 14:18:47 -0000`
+
+The `nobleo_socketcan_bridge` package was released.
+
+Version of package(s) in repository `nobleo_socketcan_bridge`:
+
+- upstream repository: https://github.com/nobleo/nobleo_socketcan_bridge.git
+- release repository: https://github.com/ros2-gbp/nobleo_socketcan_bridge-release.git
+- rosdistro version: `1.0.4-3`
+- old version: `1.0.4-3`
+- new version: `1.1.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## nobleo_socketcan_bridge (jazzy) - 1.1.0-1
 
 The packages in the `nobleo_socketcan_bridge` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release -r jazzy nobleo_socketcan_bridge` on `Mon, 21 Dec 2026 08:23:38 -0000`
